@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "247061115042",
+    "project_id": "mad1-cbb2c",
+    "storage_bucket": "mad1-cbb2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247061115042:android:0fa38358897930808fe7fb",
+        "android_client_info": {
+          "package_name": "com.example.travelapplicationv5"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "247061115042-7kee02rkt9385g51a1tg4vk4mk7q9fst.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapplicationv5",
+            "certificate_hash": "53efff4788c1cd6bb798ee4f81a01352581ce7ad"
+          }
+        },
+        {
+          "client_id": "247061115042-7pkjtgpmdb3t9e5amcjbm7h7g3aatjmv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapplicationv5",
+            "certificate_hash": "995b9d2145c3ddb0e412400130df4bd619a983ab"
+          }
+        },
+        {
+          "client_id": "247061115042-jaasg25posu6sm6b7hnoa1aqr2696tsp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapplicationv5",
+            "certificate_hash": "98f0297f58e44947cd6e0f5f3d7a499f82d75d00"
+          }
+        },
+        {
+          "client_id": "247061115042-l9o5qnemdm5volkqn102adv02j8lj36a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapplicationv5",
+            "certificate_hash": "75bfbb3bfe814ae76d8d64d29b4e5b79adc94bf5"
+          }
+        },
+        {
+          "client_id": "247061115042-rn48jbcotc9hbgr3lv7j9qpfb7jah4pq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapplicationv5",
+            "certificate_hash": "f57403b6fc9ff1af94d19000e4e510c3e6432588"
+          }
+        },
+        {
+          "client_id": "247061115042-tgvq02lfbmnrr23aehe26f45n5a2gtb1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapplicationv5",
+            "certificate_hash": "22a6f7b5ad7086ca189b22f27349395709bac591"
+          }
+        },
+        {
+          "client_id": "247061115042-2pb1t74ig15qjr4i608gc043t86dv6p0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-6g_O6d-N-cxYdAVi4bKwSlBhCxUhdSI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "247061115042-2pb1t74ig15qjr4i608gc043t86dv6p0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
